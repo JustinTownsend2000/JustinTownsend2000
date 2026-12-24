@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hello world, I'm JustinTownsend2000 📚
 
-<!--
-**JustinTownsend2000/JustinTownsend2000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open-source maintainer. Always tinkering.
 
-Here are some ideas to get you started:
+> Hello world! Exploring Elixir · Self-taught programmer · Go · gardening ✨
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** `Rust` · `C++ & Python` · `SQL & PostgreSQL` · `JavaScript` · `Python & PyTorch` · `HTML & CSS`
+
+### Curious about
+
+- databases
+- open source
+
+### Beyond code
+
+- Into bouldering
+- Will happily debate editor themes
+
+### Who am I
+
+- 🌱 Learning Russian and Italian
+- 💬 Ask me about type systems
+- 🗣️ Native Finnish, learning Bulgarian
+- 🔭 Currently building a game prototype
+
+_Feel free to reach out if something here resonates._
